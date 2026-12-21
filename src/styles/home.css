@@ -319,7 +319,7 @@
 }
 
 .place h2 em {
-  color: var(--ouro);
+  color: var(--ouro-claro);
 }
 
 .place .section-lede {
@@ -360,7 +360,7 @@
 
 .place-image figcaption {
   margin-block-start: 0.75rem;
-  color: rgb(250 244 232 / 68%);
+  color: var(--areia);
   font-size: 0.68rem;
 }
 
@@ -409,13 +409,13 @@
 }
 
 .participate h2 em {
-  color: var(--ouro);
+  color: var(--ouro-claro);
 }
 
 .participate-copy > p {
   max-inline-size: 58ch;
   margin-block: 2rem 1.5rem;
-  color: rgb(250 244 232 / 88%);
+  color: var(--areia);
   font-size: clamp(1rem, 1.5vw, 1.2rem);
 }
 

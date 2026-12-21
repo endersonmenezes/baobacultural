@@ -1,3 +1,27 @@
+@font-face {
+  font-family: "Fraunces";
+  font-style: normal;
+  font-weight: 300 600;
+  font-display: optional;
+  src: url("/assets/fonts/fraunces-latin.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Fraunces";
+  font-style: italic;
+  font-weight: 300 400;
+  font-display: optional;
+  src: url("/assets/fonts/fraunces-italic-latin.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Archivo";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: optional;
+  src: url("/assets/fonts/archivo-latin.woff2") format("woff2");
+}
+
 :root {
   --areia: #faf4e8;
   --areia-2: #f1e5cc;
@@ -7,6 +31,7 @@
   --terracota: #a64b2a;
   --terracota-escura: #7c331b;
   --ouro: #d9a03f;
+  --ouro-claro: #f0c66f;
   --ocre: #cbac7a;
   --copa: #7a7440;
   --copa-escura: #57603a;
@@ -457,6 +482,14 @@ ul {
     grid-column: 1 / -1;
     justify-self: stretch;
     padding-block-start: 0.75rem;
+  }
+
+  .js #site-nav {
+    display: none;
+  }
+
+  .js #site-nav:not([hidden]) {
+    display: block;
   }
 
   #site-nav ul {

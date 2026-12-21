@@ -95,14 +95,14 @@ section{padding:16vh 6vw;max-width:1320px;margin:0 auto;position:relative}
 .lockup .social{font-size:clamp(13px,1.1vw,16px);letter-spacing:.58em;text-transform:uppercase;font-weight:600;color:var(--copa);text-indent:.58em}
 .lockup .desc{font-size:11.5px;letter-spacing:.24em;text-transform:uppercase;opacity:.55;text-indent:.24em}
 .concept-list{margin-top:6vh;display:grid;grid-template-columns:repeat(4,1fr);gap:34px}
-.concept-list .item h4{font-family:var(--serif);font-size:19px;font-weight:500;margin-bottom:8px}
+.concept-list .item h3{font-family:var(--serif);font-size:19px;font-weight:500;margin-bottom:8px}
 .concept-list .item .glyph{height:44px;margin-bottom:16px;color:var(--terracota)}
 .concept-list .item p{font-size:13.5px;color:rgba(74,44,26,.78)}
 @media(max-width:900px){.concept-list{grid-template-columns:1fr 1fr}}
 .marks{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:5vh}
 .mark{border:1px solid rgba(74,44,26,.18);border-radius:4px;padding:34px;text-align:center}
 .mark img{width:min(200px,60%);margin:0 auto 22px}
-.mark h4{font-family:var(--serif);font-weight:500;font-size:18px;margin-bottom:6px}
+.mark h3{font-family:var(--serif);font-weight:500;font-size:18px;margin-bottom:6px}
 .mark p{font-size:13px;color:rgba(74,44,26,.75)}
 @media(max-width:900px){.marks{grid-template-columns:1fr}}
 .versions{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:5vh}
@@ -134,7 +134,7 @@ section{padding:16vh 6vw;max-width:1320px;margin:0 auto;position:relative}
 @media(max-width:900px){.donts{grid-template-columns:1fr 1fr}.clearspace{grid-template-columns:1fr}}
 .downloads{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:4vh}
 .dl-group{border:1px solid rgba(74,44,26,.18);border-radius:4px;padding:28px 30px;background:var(--areia)}
-.dl-group h4{font-family:var(--serif);font-weight:500;font-size:19px;margin-bottom:16px;color:var(--terracota)}
+.dl-group h3{font-family:var(--serif);font-weight:500;font-size:19px;margin-bottom:16px;color:var(--terracota)}
 .dl-group a{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-top:1px solid rgba(74,44,26,.12);font-size:13.5px;font-weight:600;color:var(--casca);text-decoration:none;transition:color .25s}
 .dl-group a::after{content:"↓";color:var(--terracota);font-size:15px}
 .dl-group a:hover{color:var(--terracota)}
@@ -145,7 +145,7 @@ section{padding:16vh 6vw;max-width:1320px;margin:0 auto;position:relative}
 .swatch{border-radius:4px;overflow:hidden;border:1px solid rgba(74,44,26,.16)}
 .swatch .fill{height:190px}
 .swatch .info{background:var(--areia);padding:20px 22px}
-.swatch h4{font-family:var(--serif);font-weight:500;font-size:19px}
+.swatch h3{font-family:var(--serif);font-weight:500;font-size:19px}
 .swatch .role{font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:var(--terracota);margin:4px 0 12px}
 .swatch dl{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;font-size:12.5px}
 .swatch dt{opacity:.5;font-weight:600}
@@ -169,7 +169,7 @@ section{padding:16vh 6vw;max-width:1320px;margin:0 auto;position:relative}
 .type-hero .specimen em{font-style:italic;color:var(--terracota)}
 .type-hero .meta{display:flex;justify-content:space-between;margin-top:22px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;opacity:.55;flex-wrap:wrap;gap:10px}
 .type-grid{display:grid;grid-template-columns:1fr 1fr;gap:5vw;margin-top:8vh}
-.type-card h4{font-family:var(--serif);font-size:22px;font-weight:500;margin-bottom:4px}
+.type-card h3{font-family:var(--serif);font-size:22px;font-weight:500;margin-bottom:4px}
 .type-card .use{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--terracota);margin-bottom:18px}
 .type-card .aa{font-size:64px;line-height:1.15;margin-bottom:18px}
 .type-card .aa.sans{font-family:var(--sans);font-weight:600}
@@ -186,7 +186,7 @@ section{padding:16vh 6vw;max-width:1320px;margin:0 auto;position:relative}
 .elements-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:5vh}
 .element{border:1px solid rgba(74,44,26,.18);border-radius:4px;padding:30px;text-align:center}
 .element .art{height:120px;display:flex;align-items:center;justify-content:center;margin-bottom:18px;color:var(--terracota)}
-.element h4{font-family:var(--serif);font-weight:500;font-size:18px;margin-bottom:6px}
+.element h3{font-family:var(--serif);font-weight:500;font-size:18px;margin-bottom:6px}
 .element p{font-size:13px;color:rgba(74,44,26,.75)}
 @media(max-width:900px){.elements-grid{grid-template-columns:1fr}}
 
@@ -200,7 +200,7 @@ section{padding:16vh 6vw;max-width:1320px;margin:0 auto;position:relative}
 .app.half{grid-column:span 6}
 .app.third{grid-column:span 4}
 .app .cap{padding:18px 22px;background:var(--areia)}
-.app .cap h4{font-family:var(--serif);font-weight:500;font-size:17px}
+.app .cap h3{font-family:var(--serif);font-weight:500;font-size:17px}
 .app .cap p{font-size:12.5px;color:rgba(74,44,26,.7);margin-top:3px}
 .app.flat{display:flex;flex-direction:column}
 @media(max-width:900px){.app.half,.app.third{grid-column:span 12}}
@@ -230,7 +230,7 @@ pre.code .c{color:rgba(250,244,232,.45)}
 .btn-primary{background:var(--ouro);color:var(--casca)}
 .btn-outline{background:transparent;color:var(--areia);border:1.5px solid rgba(250,244,232,.6)}
 .token-card{background:rgba(250,244,232,.07);border:1px solid rgba(250,244,232,.16);border-radius:6px;padding:26px 30px;max-width:340px}
-.token-card h4{font-family:var(--serif);font-weight:500;font-size:20px;color:var(--areia)}
+.token-card h3{font-family:var(--serif);font-weight:500;font-size:20px;color:var(--areia)}
 .token-card p{font-size:13.5px;color:rgba(250,244,232,.7);margin-top:6px}
 .guide-closing{padding:10vh 6vw 16vh;max-width:1320px;margin:0 auto}
 .guide-closing .big{font-family:var(--serif);font-weight:300;font-size:clamp(34px,5vw,68px);line-height:1.15;max-width:16em}
@@ -476,4 +476,43 @@ pre.code .c{color:rgba(250,244,232,.45)}
   .guide-hero .hero-symbol img {
     animation: none;
   }
+}
+
+.guide-main .pilar .roman {
+  color: var(--terracota);
+}
+
+.guide-main .quote cite,
+.guide-main .type-hero .meta,
+.guide-main .type-scale .tag,
+.guide-main .type-scale .sz {
+  color: var(--casca-2);
+  opacity: 1;
+}
+
+.guide-main .lockup .social,
+.guide-main .ig-body .t2 {
+  color: var(--copa-2);
+}
+
+.guide-main .lockup .desc {
+  color: var(--casca-2);
+  opacity: 1;
+}
+
+.guide-main .version.v-dark figcaption {
+  color: var(--areia);
+  opacity: 1;
+}
+
+.guide-main .proportion .seg:last-child {
+  background: var(--copa-2) !important;
+}
+
+.guide-main .ig-head small {
+  color: #666;
+}
+
+.guide-main pre.code .c {
+  color: #c8b9a8;
 }
