@@ -1,4 +1,6 @@
 ---
+import '../styles/global.css';
+
 interface Props {
   title: string;
   description: string;
@@ -35,5 +37,8 @@ const socialImage = new URL('/assets/mockup-banner.jpg', Astro.site);
   <body>
     <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
     <slot />
+    <script>
+      import '../scripts/reveal.js';
+    </script>
   </body>
 </html>
