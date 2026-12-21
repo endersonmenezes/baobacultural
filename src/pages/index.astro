@@ -1,0 +1,156 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SiteHeader from '../components/SiteHeader.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+---
+<BaseLayout
+  title="Associação Baobá Cultural — Capoeira, cultura e comunidade"
+  description="Capoeira, cultura e ação social em Marialva, Paraná. Conheça a Associação Baobá Cultural e sua trajetória de mais de 15 anos com a comunidade."
+>
+  <SiteHeader current="home" />
+  <main id="conteudo" tabindex="-1">
+    <section id="inicio" class="hero" aria-labelledby="hero-title">
+      <div class="hero-orbit" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <h1 id="hero-title">Cultura que cria <em>raízes.</em><br>Capoeira que faz <em>florescer.</em></h1>
+        <p class="hero-intro">A Associação Baobá Cultural reúne capoeira, cultura e ação social para fortalecer gerações em Marialva, no Paraná.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#sobre">Conheça o Baobá</a>
+          <a class="text-link" href="#atuacao">Veja como atuamos <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="hero-details">
+          <p>Marialva <span aria-hidden="true">·</span> Paraná</p>
+          <p>Mais de 15 anos de trabalho com a comunidade</p>
+        </div>
+      </div>
+
+      <figure class="hero-art">
+        <div class="hero-ring" aria-hidden="true"></div>
+        <img src="/assets/svg/baoba-simbolo-color.svg" width="900" height="900" alt="Baobá com raízes profundas, copa generosa, berimbau e o anel da roda de capoeira">
+        <figcaption>Memória que sustenta. Cultura que movimenta.</figcaption>
+      </figure>
+
+      <svg class="roots-line" viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.2">
+        <path d="M0 94C240 72 390 36 720 30S1200 72 1440 94"/>
+        <path d="M0 100C300 84 480 60 720 56s420 28 720 44" opacity=".55"/>
+        <path d="M0 100C360 94 560 82 720 80s360 14 720 20" opacity=".3"/>
+      </svg>
+    </section>
+
+    <section id="sobre" class="section about" aria-labelledby="sobre-title">
+      <div class="section-heading reveal">
+        <h2 id="sobre-title">Uma árvore.<br><em>Muitas histórias.</em></h2>
+        <p class="section-lede">O baobá guarda água no tronco para atravessar a seca e oferece abrigo sob sua copa. Em Marialva, essa imagem ganha movimento: uma comunidade que preserva memórias e constrói futuro junta.</p>
+      </div>
+
+      <div class="about-story reveal">
+        <p>A Associação Baobá Cultural nasce da trajetória de <strong>Mestre Pajé, Professora Tanajura, Graduado Pimentão e Rosi</strong>. São mais de 15 anos de trabalho com crianças e jovens, ligados à linhagem baiana da Abadá-Capoeira por meio do Centro Cultural Betel.</p>
+        <p>Da Bahia ao interior do Paraná, a capoeira carrega conhecimentos que passam de pessoa para pessoa. Cada roda renova esse pacto entre gerações: quem chega encontra espaço para aprender, e quem ensina mantém viva a memória de quem veio antes.</p>
+      </div>
+
+      <div class="values">
+        <article class="value reveal">
+          <svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+            <path d="M24 43V18M24 27C15 24 11 17 10 8M24 23C33 20 37 14 38 6M12 43c5-8 19-8 24 0"/>
+          </svg>
+          <h3>Ancestralidade</h3>
+          <p>Honrar as histórias e os conhecimentos que atravessam gerações e continuam presentes em cada gesto.</p>
+        </article>
+        <article class="value reveal">
+          <svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+            <circle cx="24" cy="24" r="19"/>
+            <path d="M24 5v38M5 24h38" opacity=".45"/>
+          </svg>
+          <h3>Resistência</h3>
+          <p>Transformar a cultura em força coletiva, mantendo vivas as raízes afro-brasileiras e os espaços de encontro.</p>
+        </article>
+        <article class="value reveal">
+          <svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+            <path d="M7 37c5-12 29-12 34 0M12 27c3-10 21-10 24 0M19 17c2-5 8-5 10 0"/>
+          </svg>
+          <h3>Acolhimento</h3>
+          <p>Abrir a roda para diferentes histórias, corpos e idades, com respeito, cuidado e senso de pertencimento.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="atuacao" class="section practice" aria-labelledby="atuacao-title">
+      <div class="section-heading reveal">
+        <h2 id="atuacao-title">A roda é onde<br><em>tudo acontece.</em></h2>
+        <p class="section-lede">Corpo, música e convivência se encontram em um trabalho que atravessa o jogo e alcança a vida em comunidade.</p>
+      </div>
+
+      <div class="practice-list">
+        <article class="practice-item reveal">
+          <span class="practice-index" aria-hidden="true">I</span>
+          <div>
+            <h3>Capoeira</h3>
+            <p>No jogo, na música e na oralidade, a capoeira aproxima gerações. Cada roda é um espaço de aprendizagem, disciplina, expressão e respeito.</p>
+          </div>
+          <svg viewBox="0 0 96 96" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+            <path d="M24 12c32 16 48 40 48 72M25 12c-5 26-4 51 4 73M69 73c-10 0-18 5-18 11s8 6 18 6 18 0 18-6-8-11-18-11Z"/>
+          </svg>
+        </article>
+        <article class="practice-item reveal">
+          <span class="practice-index" aria-hidden="true">II</span>
+          <div>
+            <h3>Cultura</h3>
+            <p>A capoeira reúne arte, história e identidade. Ao celebrar seus saberes e sua herança afro-brasileira, o Baobá mantém a memória em movimento.</p>
+          </div>
+          <svg viewBox="0 0 96 96" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+            <circle cx="48" cy="48" r="34"/>
+            <circle cx="48" cy="48" r="23" opacity=".45"/>
+            <path d="M48 14v68M14 48h68" opacity=".45"/>
+          </svg>
+        </article>
+        <article class="practice-item reveal">
+          <span class="practice-index" aria-hidden="true">III</span>
+          <div>
+            <h3>Ação social</h3>
+            <p>O cuidado continua fora da roda. A associação traduz sua trajetória em acolhimento e presença junto a crianças, jovens e à comunidade.</p>
+          </div>
+          <svg viewBox="0 0 96 96" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+            <path d="M20 70c7-21 49-21 56 0M29 47c5-17 33-17 38 0M40 28c3-8 13-8 16 0"/>
+            <path d="M17 78h62" opacity=".45"/>
+          </svg>
+        </article>
+      </div>
+
+      <figure class="manifesto reveal">
+        <img src="/assets/svg/baoba-selo-negativo.svg" width="900" height="900" loading="lazy" alt="Selo circular do Baobá">
+        <blockquote>
+          <p>“Sob a copa,<br><em>todos cabem.</em>”</p>
+        </blockquote>
+        <figcaption>Uma comunidade cresce quando cada pessoa encontra o seu lugar.</figcaption>
+      </figure>
+    </section>
+
+    <section id="marialva" class="section place" aria-labelledby="marialva-title">
+      <div class="place-copy reveal">
+        <h2 id="marialva-title">Plantado em<br><em>Marialva.</em></h2>
+        <p class="section-lede">Uma árvore de memória africana, uma herança que passou pela Bahia e uma história que cresce no interior do Paraná.</p>
+        <p>Marialva é o ponto de partida e o lugar de encontro do Baobá. Aqui, a capoeira aproxima pessoas, fortalece vínculos e faz da cultura uma presença viva na cidade.</p>
+        <div class="place-signature">
+          <span>Associação Baobá Cultural</span>
+          <span>Marialva <span aria-hidden="true">·</span> Paraná <span aria-hidden="true">·</span> Brasil</span>
+        </div>
+      </div>
+
+      <figure class="place-image reveal">
+        <img src="/assets/mockup-banner.jpg" width="2048" height="1152" loading="lazy" alt="Ilustração da identidade Baobá aplicada a um banner, com uma roda de capoeira ao fundo">
+        <figcaption>Aplicação ilustrativa da marca em um encontro de capoeira.</figcaption>
+      </figure>
+    </section>
+
+    <section id="participe" class="section participate" aria-labelledby="participe-title">
+      <div class="participate-orbit" aria-hidden="true"></div>
+      <img class="participate-mark" src="/assets/svg/baoba-roda-mono.svg" width="900" height="911" loading="lazy" alt="">
+      <div class="participate-copy reveal">
+        <h2 id="participe-title">Tem espaço para você<br><em>sob esta copa.</em></h2>
+        <p>O Baobá segue crescendo com quem participa, aprende, ensina e apoia a cultura em Marialva. Esta é a nossa primeira casa digital: um ponto de encontro para apresentar quem somos e os próximos passos da associação.</p>
+        <a class="text-link" href="#inicio">Voltar ao início <span aria-hidden="true">↑</span></a>
+      </div>
+    </section>
+  </main>
+  <SiteFooter />
+</BaseLayout>

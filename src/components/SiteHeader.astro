@@ -1,0 +1,30 @@
+---
+interface Props {
+  current?: 'home' | 'brand';
+}
+
+const { current = 'home' } = Astro.props;
+---
+<header class="site-header">
+  <a class="brand" href="/" aria-label="Associação Baobá Cultural — início">
+    <img src="/assets/svg/baoba-simbolo-color.svg" width="48" height="48" alt="">
+    <span class="brand-name">Baobá <strong>Cultural</strong></span>
+  </a>
+
+  <button id="menu-toggle" class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" hidden>
+    <span>Menu</span>
+    <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+      <path d="M4 7h16M4 12h16M4 17h16"></path>
+    </svg>
+  </button>
+
+  <nav id="site-nav" aria-label="Navegação principal">
+    <ul>
+      <li><a href="/#sobre">O Baobá</a></li>
+      <li><a href="/#atuacao">O que fazemos</a></li>
+      <li><a href="/#marialva">Marialva</a></li>
+      <li><a href="/design-system/" aria-current={current === 'brand' ? 'page' : undefined}>Guia da marca</a></li>
+      <li><a class="nav-cta" href="/#participe">Participe</a></li>
+    </ul>
+  </nav>
+</header>

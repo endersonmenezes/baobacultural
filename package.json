@@ -1,0 +1,32 @@
+{
+  "name": "baobacultural",
+  "version": "1.0.0",
+  "description": "Site público da Associação Baobá Cultural",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/endersonmenezes/baobacultural.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/endersonmenezes/baobacultural/issues"
+  },
+  "homepage": "https://github.com/endersonmenezes/baobacultural#readme",
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "private": true,
+  "dependencies": {
+    "astro": "^7.5.2"
+  }
+}
