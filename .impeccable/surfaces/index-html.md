@@ -2,7 +2,7 @@
 version: 1
 slug: "index-html"
 primary_target: "index.html"
-related_targets: ["baoba-design-system/index.html"]
+related_targets: ["src/pages/design-system/index.astro"]
 ---
 
 # Homepage — surface brief
