@@ -30,7 +30,6 @@
     ],
     "motion": [
       { "name": "ease-standard", "value": "cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "Curva de saída do site (global.css): links, botões, revelações." },
-      { "name": "ease-legacy-guide", "value": "cubic-bezier(.785,.135,.15,.86)", "purpose": "Curva do guia (design-system.css), incluída na transição de fundo entre seções." },
       { "name": "reveal-entry", "value": "@keyframes reveal-entry { from { opacity: 0; transform: translateY(1.75rem); } to { opacity: 1; transform: translateY(0); } }", "purpose": "Entrada de blocos .reveal por scroll (animation-timeline: view() com fallback IntersectionObserver). 0.75s." },
       { "name": "hero-art-enter", "value": "@keyframes hero-art-enter { from { opacity: 0; transform: translateY(1.5rem) rotate(-2deg); } to { opacity: 1; transform: translateY(0) rotate(0); } }", "purpose": "Entrada do símbolo no herói, 1.1s, apenas com prefers-reduced-motion: no-preference." }
     ],

@@ -426,23 +426,28 @@ import '../../styles/design-system.css';
 
 <!-- ============ 07 TOKENS ============ -->
 <section id="tokens" class="tokens-sec" data-bg="#4A2C1A" data-dark="true">
-  <div class="sec-label reveal"><span class="sec-num">07</span><h2 class="sec-title" style="color:#FAF4E8">A Semente do Futuro Site</h2></div>
+  <div class="sec-label reveal"><span class="sec-num">07</span><h2 class="sec-title" style="color:#FAF4E8">Tokens para o futuro site</h2></div>
   <p class="lede reveal" style="color:#FAF4E8">Este Design System <em>já é a fundação</em> do site da associação: os mesmos tokens, tipos e componentes crescem para páginas de projetos, agenda de rodas e doações.</p>
 
-<pre class="code reveal"><span class="c">/* tokens.css — Associação Baobá Cultural */</span>
-:root{
-  <span class="k">--areia</span>:    #FAF4E8;  <span class="c">/* fundo */</span>
-  <span class="k">--casca</span>:    #4A2C1A;  <span class="c">/* textos */</span>
-  <span class="k">--terracota</span>:#A64B2A;  <span class="c">/* primária */</span>
-  <span class="k">--ouro</span>:     #D9A03F;  <span class="c">/* destaque */</span>
-  <span class="k">--copa</span>:     #7A7440;  <span class="c">/* apoio */</span>
-  <span class="k">--argila</span>:   #AF6C5F;  <span class="c">/* apoio quente */</span>
-
-  <span class="k">--font-display</span>: "Fraunces", serif;
-  <span class="k">--font-text</span>:    "Archivo", sans-serif;
-
-  <span class="k">--radius</span>: 4px;
-  <span class="k">--ease</span>:   cubic-bezier(.785,.135,.15,.86);
+<pre class="code reveal"><span class="c">/* src/styles/tokens.css — Associação Baobá Cultural */</span>
+:root {
+  <span class="k">--areia</span>: #faf4e8;
+  <span class="k">--areia-2</span>: #f1e5cc;
+  <span class="k">--areia-3</span>: #e7d6b4;
+  <span class="k">--casca</span>: #4a2c1a;
+  <span class="k">--casca-2</span>: #6b4226;
+  <span class="k">--terracota</span>: #a64b2a;
+  <span class="k">--terracota-escura</span>: #7c331b;
+  <span class="k">--ouro</span>: #d9a03f;
+  <span class="k">--ouro-claro</span>: #f0c66f;
+  <span class="k">--ocre</span>: #cbac7a;
+  <span class="k">--copa</span>: #7a7440;
+  <span class="k">--copa-escura</span>: #57603a;
+  <span class="k">--argila</span>: #af6c5f;
+  <span class="k">--serif</span>: "Fraunces", Georgia, serif;
+  <span class="k">--sans</span>: "Archivo", system-ui, sans-serif;
+  <span class="k">--ease</span>: cubic-bezier(0.16, 1, 0.3, 1);
+  <span class="k">--page-gutter</span>: clamp(1.25rem, 5vw, 5rem);
 }</pre>
 
   <div class="components reveal">

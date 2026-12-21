@@ -45,7 +45,7 @@ src/
   layouts/          Estrutura HTML e metadados
   pages/            Homepage e design system
   scripts/          Melhorias progressivas em JavaScript
-  styles/           Tokens e estilos das páginas
+  styles/           tokens.css como fonte única dos tokens e estilos das páginas
 public/
   assets/           Símbolos, mockups, fontes e licenças
   CNAME             Domínio customizado do GitHub Pages
@@ -75,3 +75,5 @@ O endereço `www.baobacultural.com.br` usa CNAME para `endersonmenezes.github.io
 Os símbolos e mockups estão centralizados em `public/assets/`. Os mockups são aplicações ilustrativas da identidade visual.
 
 Fraunces e Archivo são hospedadas localmente em WOFF2 para reduzir dependência de terceiros e evitar mudanças de layout durante a carga. Suas licenças OFL estão em `public/assets/fonts/`.
+
+O pacote npm do site é privado e usa `UNLICENSED` até que uma licença de código seja escolhida. Essa marcação não altera as licenças OFL das fontes.

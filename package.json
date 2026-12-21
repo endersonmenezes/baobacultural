@@ -16,12 +16,12 @@
   },
   "keywords": [],
   "author": "",
-  "license": "ISC",
+  "license": "UNLICENSED",
   "type": "module",
   "bugs": {
     "url": "https://github.com/endersonmenezes/baobacultural/issues"
   },
-  "homepage": "https://github.com/endersonmenezes/baobacultural#readme",
+  "homepage": "https://baobacultural.com.br/",
   "engines": {
     "node": ">=22.23.4"
   },

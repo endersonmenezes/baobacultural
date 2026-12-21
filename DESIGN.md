@@ -99,7 +99,7 @@ A personalidade é terrosa, ancestral e acolhedora, com densidade baixa e muito 
 
 ## Colors
 
-Uma paleta terrosa e ancestral — o barro de Marialva, o ouro do pôr-do-sol, a oliva da copa, a areia do algodão — sistematizada a partir dos assets de marca aprovados.
+Uma paleta terrosa e ancestral — o barro de Marialva, o ouro do pôr-do-sol, a oliva da copa, a areia do algodão — sistematizada a partir dos assets de marca aprovados. Todas as cores, fontes, easing e gutter compartilhados têm uma única definição em `src/styles/tokens.css`.
 
 ### Primary
 - **Terracota** (#a64b2a): a voz da marca. Botão principal, ênfases em itálico dentro de manchetes, ícones de linha, numerais de seção e detalhes da composição do herói (ponto no anel, linha de raízes). Na homepage é o único acento de ação.

@@ -11,7 +11,6 @@ if ('IntersectionObserver' in window) {
     entries.forEach((entry) => {
       if (!entry.isIntersecting) return;
       document.body.style.background = entry.target.getAttribute('data-bg');
-      document.body.classList.toggle('dark-section', entry.target.getAttribute('data-dark') === 'true');
     });
   }, { rootMargin: '-45% 0px -45% 0px' });
 
