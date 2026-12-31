@@ -1,0 +1,13 @@
+# Associação Baobá Cultural
+
+> Organização de capoeira, cultura afro-brasileira e ação social em Marialva, Paraná, com mais de 15 anos de trabalho com crianças, jovens e a comunidade.
+
+## História
+
+Nascida da trajetória de Mestre Pajé, Professora Tanajura, Graduado Pimentão e Rosi, ligada à linhagem baiana da Abadá-Capoeira por meio do Centro Cultural Betel.
+
+## Páginas
+
+- [Página inicial](https://baobacultural.com.br/): Apresentação institucional, história, valores (ancestralidade, resistência e acolhimento) e atuação em Marialva (PR).
+- [Guia da marca (Design System)](https://baobacultural.com.br/design-system/): Símbolos, versões, paleta de cores, tipografia (Fraunces e Archivo), elementos gráficos, aplicações e downloads oficiais em SVG e PNG.
+- [Sitemap XML](https://baobacultural.com.br/sitemap.xml)

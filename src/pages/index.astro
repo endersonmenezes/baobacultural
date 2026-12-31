@@ -8,6 +8,44 @@ import '../styles/home.css';
   title="Associação Baobá Cultural — Capoeira, cultura e comunidade"
   description="Capoeira, cultura e ação social em Marialva, Paraná. Conheça a Associação Baobá Cultural e sua trajetória de mais de 15 anos com a comunidade."
 >
+  <script slot="head" type="application/ld+json" is:inline>
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "NGO",
+          "@id": "https://baobacultural.com.br/#organization",
+          "name": "Associação Baobá Cultural",
+          "url": "https://baobacultural.com.br/",
+          "logo": "https://baobacultural.com.br/assets/svg/baoba-simbolo-color.svg",
+          "description": "Capoeira, cultura e ação social em Marialva, Paraná. Mais de 15 anos de trabalho com a comunidade.",
+          "areaServed": {
+            "@type": "City",
+            "name": "Marialva",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Paraná",
+              "containedInPlace": {
+                "@type": "Country",
+                "name": "BR"
+              }
+            }
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://baobacultural.com.br/#website",
+          "url": "https://baobacultural.com.br/",
+          "name": "Associação Baobá Cultural",
+          "description": "Capoeira, cultura e ação social em Marialva, Paraná. Conheça a Associação Baobá Cultural e sua trajetória de mais de 15 anos com a comunidade.",
+          "inLanguage": "pt-BR",
+          "publisher": {
+            "@id": "https://baobacultural.com.br/#organization"
+          }
+        }
+      ]
+    }
+  </script>
   <SiteHeader current="home" />
   <main id="conteudo" tabindex="-1">
     <section id="inicio" class="hero" aria-labelledby="hero-title">
@@ -27,7 +65,7 @@ import '../styles/home.css';
 
       <figure class="hero-art">
         <div class="hero-ring" aria-hidden="true"></div>
-        <img src="/assets/svg/baoba-simbolo-color.svg" width="900" height="900" alt="Baobá com raízes profundas, copa generosa, berimbau e o anel da roda de capoeira">
+        <img src="/assets/svg/baoba-simbolo-color.svg" width="900" height="900" fetchpriority="high" decoding="async" alt="Baobá com raízes profundas, copa generosa, berimbau e o anel da roda de capoeira">
         <figcaption>Memória que sustenta. Cultura que movimenta.</figcaption>
       </figure>
 
@@ -118,7 +156,7 @@ import '../styles/home.css';
       </div>
 
       <figure class="manifesto reveal">
-        <img src="/assets/svg/baoba-selo-negativo.svg" width="900" height="900" loading="lazy" alt="Selo circular do Baobá">
+        <img src="/assets/svg/baoba-selo-negativo.svg" width="900" height="900" loading="lazy" decoding="async" alt="Selo circular do Baobá">
         <blockquote>
           <p>“Sob a copa,<br><em>todos cabem.</em>”</p>
         </blockquote>
@@ -138,14 +176,14 @@ import '../styles/home.css';
       </div>
 
       <figure class="place-image reveal">
-        <img src="/assets/mockup-banner.jpg" width="2048" height="1152" loading="lazy" alt="Ilustração da identidade Baobá aplicada a um banner, com uma roda de capoeira ao fundo">
+        <img src="/assets/mockup-banner.jpg" width="2048" height="1152" loading="lazy" decoding="async" alt="Ilustração da identidade Baobá aplicada a um banner, com uma roda de capoeira ao fundo">
         <figcaption>Aplicação ilustrativa da marca em um encontro de capoeira.</figcaption>
       </figure>
     </section>
 
     <section id="participe" class="section participate" aria-labelledby="participe-title">
       <div class="participate-orbit" aria-hidden="true"></div>
-      <img class="participate-mark" src="/assets/svg/baoba-roda-mono.svg" width="900" height="911" loading="lazy" alt="">
+      <img class="participate-mark" src="/assets/svg/baoba-roda-mono.svg" width="900" height="911" loading="lazy" decoding="async" alt="">
       <div class="participate-copy reveal">
         <h2 id="participe-title">Tem espaço para você<br><em>sob esta copa.</em></h2>
         <p>O Baobá segue crescendo com quem participa, aprende, ensina e apoia a cultura em Marialva. Esta é a nossa primeira casa digital: um ponto de encontro para apresentar quem somos e os próximos passos da associação.</p>

@@ -8,6 +8,41 @@ import '../../styles/design-system.css';
   title="Guia da marca — Associação Baobá Cultural"
   description="Design System público da Associação Baobá Cultural: símbolos, cores, tipografia, elementos gráficos, aplicações e arquivos da marca para a comunidade."
 >
+  <script slot="head" type="application/ld+json" is:inline>
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://baobacultural.com.br/design-system/#page",
+          "url": "https://baobacultural.com.br/design-system/",
+          "name": "Guia da marca — Associação Baobá Cultural",
+          "description": "Design System público da Associação Baobá Cultural: símbolos, cores, tipografia, elementos gráficos, aplicações e arquivos da marca para a comunidade.",
+          "inLanguage": "pt-BR",
+          "isPartOf": {
+            "@id": "https://baobacultural.com.br/#website"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Início",
+              "item": "https://baobacultural.com.br/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Guia da marca",
+              "item": "https://baobacultural.com.br/design-system/"
+            }
+          ]
+        }
+      ]
+    }
+  </script>
   <SiteHeader current="brand" />
   <main id="conteudo" class="guide-main" tabindex="-1">
     <div class="guide-toolbar">
@@ -30,7 +65,7 @@ import '../../styles/design-system.css';
 
 
 <section class="hero guide-hero" id="top" data-bg="#FAF4E8">
-  <div class="hero-symbol"><img src="/assets/svg/baoba-simbolo-color.svg" width="900" height="900" alt="Símbolo do Baobá com berimbau"></div>
+  <div class="hero-symbol"><img src="/assets/svg/baoba-simbolo-color.svg" width="900" height="900" fetchpriority="high" decoding="async" alt="Símbolo do Baobá com berimbau"></div>
   
   <h1>BAO<span class="a-accent">BÁ</span></h1>
   <div class="hero-sub">
@@ -86,7 +121,7 @@ import '../../styles/design-system.css';
 
   <div class="lockup-stage reveal">
     <div class="lockup">
-      <img src="/assets/symbol-a.png" alt="Símbolo principal Baobá">
+      <img src="/assets/symbol-a.png" width="900" height="900" decoding="async" alt="Símbolo principal Baobá">
       <div>
         <div class="word">BAO<span>BÁ</span></div>
         <div class="social">Cultural</div>
@@ -117,17 +152,17 @@ import '../../styles/design-system.css';
   <h3 class="reveal" style="font-family:var(--serif);font-weight:500;font-size:clamp(26px,3vw,40px);margin-top:11vh">Arquitetura de marca</h3>
   <div class="marks">
     <div class="mark reveal">
-      <img src="/assets/symbol-a.png" alt="Marca principal">
+      <img src="/assets/symbol-a.png" width="900" height="900" decoding="async" alt="Marca principal">
       <h3>Marca Principal</h3>
       <p>Uso institucional geral: documentos, site, fachada, uniformes oficiais e comunicação formal da associação.</p>
     </div>
     <div class="mark reveal">
-      <img src="/assets/symbol-b.png" alt="Selo Ancestral">
+      <img src="/assets/symbol-b.png" width="900" height="900" decoding="async" alt="Selo Ancestral">
       <h3>Selo Ancestral</h3>
       <p>Versão-emblema para certificados, batizados, formaturas de corda e peças comemorativas. Funciona como carimbo de honra.</p>
     </div>
     <div class="mark reveal">
-      <img src="/assets/symbol-c.png" alt="Baobá em Roda">
+      <img src="/assets/symbol-c.png" width="900" height="911" decoding="async" alt="Baobá em Roda">
       <h3>Baobá em Roda</h3>
       <p>Marca afetiva para festivais, turmas infantis e ações comunitárias: a roda de pessoas dançando ao redor da árvore.</p>
     </div>
@@ -135,16 +170,16 @@ import '../../styles/design-system.css';
 
   <h3 class="reveal" style="font-family:var(--serif);font-weight:500;font-size:clamp(26px,3vw,40px);margin-top:11vh">Versões</h3>
   <div class="versions">
-    <figure class="version reveal"><img src="/assets/symbol-a.png" alt="Versão colorida"><figcaption>Colorida · fundos claros</figcaption></figure>
-    <figure class="version v-mono reveal"><img src="/assets/symbol-a-mono.png" alt="Versão monocromática"><figcaption>Monocromática · 1 cor</figcaption></figure>
-    <figure class="version v-dark reveal"><img src="/assets/symbol-a-neg.png" alt="Versão negativa"><figcaption>Negativa · fundos escuros</figcaption></figure>
+    <figure class="version reveal"><img src="/assets/symbol-a.png" width="900" height="900" decoding="async" alt="Versão colorida"><figcaption>Colorida · fundos claros</figcaption></figure>
+    <figure class="version v-mono reveal"><img src="/assets/symbol-a-mono.png" width="900" height="900" decoding="async" alt="Versão monocromática"><figcaption>Monocromática · 1 cor</figcaption></figure>
+    <figure class="version v-dark reveal"><img src="/assets/symbol-a-neg.png" width="900" height="900" decoding="async" alt="Versão negativa"><figcaption>Negativa · fundos escuros</figcaption></figure>
   </div>
 
   <div class="clearspace">
     <div class="cs-box reveal">
       <div class="cs-inner">
         <span class="cs-tag n">x</span><span class="cs-tag s">x</span><span class="cs-tag e">x</span><span class="cs-tag w">x</span>
-        <img src="/assets/symbol-a.png" alt="Área de proteção">
+        <img src="/assets/symbol-a.png" width="900" height="900" decoding="async" alt="Área de proteção">
       </div>
     </div>
     <div class="reveal">
@@ -156,10 +191,10 @@ import '../../styles/design-system.css';
 
   <h3 class="reveal" style="font-family:var(--serif);font-weight:500;font-size:clamp(26px,3vw,40px);margin-top:11vh">Usos indevidos</h3>
   <div class="donts">
-    <div class="dont d1 reveal"><img src="/assets/symbol-a.png" alt=""><p>Não deformar, esticar ou comprimir o símbolo.</p></div>
-    <div class="dont d2 reveal"><img src="/assets/symbol-a.png" alt=""><p>Não alterar as cores oficiais da paleta.</p></div>
-    <div class="dont d3 reveal"><img src="/assets/symbol-a.png" alt=""><p>Não aplicar sobre fundos de baixo contraste ou fotos poluídas.</p></div>
-    <div class="dont d4 reveal"><img src="/assets/symbol-a.png" alt=""><p>Não rotacionar nem adicionar sombras e efeitos.</p></div>
+    <div class="dont d1 reveal"><img src="/assets/symbol-a.png" width="900" height="900" decoding="async" alt=""><p>Não deformar, esticar ou comprimir o símbolo.</p></div>
+    <div class="dont d2 reveal"><img src="/assets/symbol-a.png" width="900" height="900" decoding="async" alt=""><p>Não alterar as cores oficiais da paleta.</p></div>
+    <div class="dont d3 reveal"><img src="/assets/symbol-a.png" width="900" height="900" decoding="async" alt=""><p>Não aplicar sobre fundos de baixo contraste ou fotos poluídas.</p></div>
+    <div class="dont d4 reveal"><img src="/assets/symbol-a.png" width="900" height="900" decoding="async" alt=""><p>Não rotacionar nem adicionar sombras e efeitos.</p></div>
   </div>
 
   <h3 class="reveal" style="font-family:var(--serif);font-weight:500;font-size:clamp(26px,3vw,40px);margin-top:11vh">Arquivos da marca</h3>
@@ -370,29 +405,29 @@ import '../../styles/design-system.css';
 
   <div class="apps">
     <figure class="app wide reveal">
-      <img src="/assets/mockup-banner.jpg" alt="Banner do Festival Baobá de Capoeira" loading="lazy">
+      <img src="/assets/mockup-banner.jpg" width="2048" height="1152" alt="Banner do Festival Baobá de Capoeira" loading="lazy" decoding="async">
       <figcaption class="cap"><h3>Banner de evento</h3><p>Lona 3 × 2 m · símbolo à esquerda, chamada em Fraunces terracota sobre Areia · faixa de cordas no rodapé para batizados.</p></figcaption>
     </figure>
     <figure class="app third reveal">
-      <img src="/assets/mockup-camiseta.jpg" alt="Camiseta Baobá Cultural" loading="lazy">
+      <img src="/assets/mockup-camiseta.jpg" width="1024" height="1536" alt="Camiseta Baobá Cultural" loading="lazy" decoding="async">
       <figcaption class="cap"><h3>Camiseta oficial</h3><p>Malha cru/ecru · peito com lockup completo · versão econômica: silk 1 cor (Casca) para grandes tiragens.</p></figcaption>
     </figure>
     <figure class="app third reveal">
-      <img src="/assets/mockup-caneca.jpg" alt="Caneca Baobá" loading="lazy">
+      <img src="/assets/mockup-caneca.jpg" width="1024" height="1536" alt="Caneca Baobá" loading="lazy" decoding="async">
       <figcaption class="cap"><h3>Caneca · brinde</h3><p>Cerâmica terracota com o Selo Ancestral em ouro · brinde para apoiadores, mestres convidados e ações de arrecadação.</p></figcaption>
     </figure>
     <figure class="app third reveal">
-      <img src="/assets/mockup-cracha.jpg" alt="Crachá de equipe" loading="lazy">
+      <img src="/assets/mockup-cracha.jpg" width="1024" height="1536" alt="Crachá de equipe" loading="lazy" decoding="async">
       <figcaption class="cap"><h3>Crachá de equipe</h3><p>Credencial 9 × 13 cm com cordão em terracota · hierarquia: símbolo, função, evento · verso com faixa de cordas.</p></figcaption>
     </figure>
     <div class="app third flat reveal">
       <div class="ig">
         <div class="ig-head">
-          <div class="avatar"><img src="/assets/symbol-a-neg.png" alt=""></div>
+          <div class="avatar"><img src="/assets/symbol-a-neg.png" width="900" height="900" decoding="async" alt=""></div>
           <div><b>Baobá Cultural</b><small>Marialva, Paraná</small></div>
         </div>
         <div class="ig-body">
-          <img src="/assets/symbol-c.png" alt="Baobá em Roda">
+          <img src="/assets/symbol-c.png" width="900" height="911" decoding="async" alt="Baobá em Roda">
           <div class="t1">Sábado tem roda!</div>
           <div class="t2">Encontro comunitário · Traga um amigo</div>
         </div>
@@ -402,7 +437,7 @@ import '../../styles/design-system.css';
       <figcaption class="cap"><h3>Post para redes</h3><p>Feed 1:1 · fundo Areia, marca Baobá em Roda, chamada curta em Fraunces · sempre com data, hora e convite.</p></figcaption>
     </div>
     <div class="app third flat reveal" style="display:flex;flex-direction:column;justify-content:center;padding:34px;background:#4A2C1A;border:none">
-      <img src="/assets/symbol-b-neg.png" alt="Selo Ancestral negativo" style="width:52%;margin:0 auto 22px">
+      <img src="/assets/symbol-b-neg.png" width="900" height="900" decoding="async" alt="Selo Ancestral negativo" style="width:52%;margin:0 auto 22px">
       <div style="text-align:center;color:#F5EBD8">
         <div style="font-family:var(--serif);font-size:22px;font-weight:500">Certificado de Batizado</div>
         <div style="font-size:11.5px;letter-spacing:.22em;text-transform:uppercase;margin-top:8px;opacity:.7">Selo Ancestral · documentos cerimoniais</div>
